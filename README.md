@@ -1,5 +1,7 @@
 # Distributed Key-Value Store (v1)
 
+[![tests](https://github.com/carlguo508/Distributed-KV-store/actions/workflows/tests.yml/badge.svg)](https://github.com/carlguo508/Distributed-KV-store/actions/workflows/tests.yml)
+
 Hash-partitioned Python key-value store: 1–4 servers, each one asyncio process with a SQLite
 database (WAL, `synchronous=FULL`, `fullfsync=ON`) and an in-memory copy of committed state.
 Writes are group-committed and acknowledged only after the transaction is durable.
